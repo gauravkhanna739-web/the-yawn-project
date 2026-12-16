@@ -12,7 +12,7 @@ dotenv.config();
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 const PORT = Number(process.env.PORT || 3000);
-const DATA_DIR = path.resolve(__dirname, 'data');
+const DATA_DIR = path.resolve(__dirname, '.runtime-data');
 const SUBSCRIBERS_FILE = path.join(DATA_DIR, 'subscribers.json');
 const ENQUIRIES_FILE = path.join(DATA_DIR, 'enquiries.json');
 const RECIPIENT_EMAIL = process.env.CONTACT_RECIPIENT_EMAIL || 'info@theyawnseries.com';
