@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { ArrowRight, BookOpen, ChevronRight } from 'lucide-react';
 import { BookMockup3D } from './BookMockup3D';
 import { OfficialLogoPlate } from './BrandLogo';
-import { BOOK_DETAILS, CORE_PILLARS } from '../data/content';
+import { BOOK_DETAILS, CORE_PILLARS } from '../content/siteContent';
 
 interface IntroductionAndFrameworkProps {
   onOpenDiscoverBook: () => void;

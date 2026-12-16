@@ -6,7 +6,7 @@ import {
   CAREER_HIGHLIGHTS,
   PERSPECTIVES_CAROUSEL,
   SERIES_BOOKS,
-} from '../data/content';
+} from '../content/siteContent';
 
 interface SeriesAndAuthorSectionProps {
   onNotifyBook: (bookTitle: string) => void;

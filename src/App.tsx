@@ -13,7 +13,7 @@ import { Navbar } from './components/Navbar';
 import { OrganisationsSection } from './components/OrganisationsSection';
 import { ResearchSection } from './components/ResearchSection';
 import { SeriesAndAuthorSection } from './components/SeriesAndAuthorSection';
-import { type ResearchArticle } from './data/content';
+import { type ResearchArticle } from './content/siteContent';
 
 export default function App() {
   const [buyModalOpen, setBuyModalOpen] = useState(false);

@@ -14,7 +14,7 @@ import {
   PUBLISHER_LINKS,
   RESEARCH_ARTICLES,
   type ResearchArticle,
-} from '../data/content';
+} from '../content/siteContent';
 import { ResearchDiagramSvg } from './ResearchDiagramSvg';
 
 interface ModalBackdropProps {

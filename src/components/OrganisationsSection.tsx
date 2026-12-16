@@ -1,6 +1,6 @@
 import React from 'react';
 import { ArrowRight, MessageCircle } from 'lucide-react';
-import { getWhatsAppUrl, TRAINING_FOCUS_AREAS } from '../data/content';
+import { getWhatsAppUrl, TRAINING_FOCUS_AREAS } from '../content/siteContent';
 
 interface OrganisationsSectionProps {
   onOpenCorporateEnquiry: () => void;

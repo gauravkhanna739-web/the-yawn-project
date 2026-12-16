@@ -5,7 +5,7 @@ import {
   LEADERSHIP_QUOTATIONS,
   RESEARCH_ARTICLES,
   type ResearchArticle,
-} from '../data/content';
+} from '../content/siteContent';
 import { ResearchDiagramSvg } from './ResearchDiagramSvg';
 
 interface ResearchSectionProps {

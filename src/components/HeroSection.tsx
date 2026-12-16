@@ -1,7 +1,7 @@
 import React from 'react';
 import { ArrowRight } from 'lucide-react';
 import { BookMockup3D } from './BookMockup3D';
-import { BRAND_CONTACT } from '../data/content';
+import { BRAND_CONTACT } from '../content/siteContent';
 
 export const HeroSection: React.FC = () => {
   return (

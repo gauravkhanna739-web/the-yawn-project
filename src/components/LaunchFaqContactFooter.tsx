@@ -15,7 +15,7 @@ import {
   ENQUIRY_CATEGORIES,
   FAQ_ITEMS,
   getWhatsAppUrl,
-} from '../data/content';
+} from '../content/siteContent';
 
 interface LaunchFaqContactFooterProps {
   selectedBookInterest: string;
